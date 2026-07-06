@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ผลงานวิชา Computer Game Development 2026 </title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #eaeaea;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header .icon {
+            font-size: 56px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-top: 10px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #e94560;
+            margin-top: 6px;
+        }
+
+        header p {
+            color: #a0a0b8;
+            margin-top: 8px;
+        }
+
+        .lab-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .lab-card {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 14px;
+            padding: 20px 24px;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .lab-card:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .lab-card .lab-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .lab-badge {
+            background: #e94560;
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+
+        .lab-card.pending .lab-badge {
+            background: #4a4a68;
+        }
+
+        .lab-card a {
+            color: #53d8fb;
+            text-decoration: none;
+        }
+
+        .lab-card a:hover {
+            text-decoration: underline;
+        }
+
+        .sub-list {
+            list-style: none;
+            margin-top: 12px;
+            padding-left: 8px;
+        }
+
+        .sub-list li {
+            padding: 8px 12px;
+            margin-top: 6px;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 8px;
+        }
+
+        .sub-list li::before {
+            content: "🎮 ";
+        }
+
+        .pending-text {
+            color: #8888a8;
+            font-size: 0.95rem;
+            margin-top: 6px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #8888a8;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="icon">🕹️</div>
+            <h1>ผลงานรายวิชา Computer Game Development</h1>
+            <h1>นายณภัตร ช้อยกิ่ง 663380262-3</h1>
+            
+            <h2>ปีการศึกษา 2026</h2>
+            <p>รวมผลงาน Lab 1 - Lab 6</p>
+        </header>
+
+        <main class="lab-list">
+            <!-- Lab 1 -->
+            <div class="lab-card">
+                <div class="lab-title">
+                    <span class="lab-badge">Lab 1</span>
+                    <a href="lab1.html">แนะนำตัวเอง</a>
+                </div>
+            </div>
+
+            <!-- Lab 2 -->
+            <div class="lab-card">
+                <div class="lab-title">
+                    <span class="lab-badge">Lab 2</span>
+                    My First 2D Game
+                </div>
+                <ul class="sub-list">
+                    <li><a href="game21.html"target="_blank">ภารกิจ 1</a></li>
+                    <li><a href="Game22.html"target="_blank">ภารกิจ 2</a></li>
+                </ul>
+            </div>
+
+            <!-- Lab 3 -->
+            <div class="lab-card pending">
+                <div class="lab-title">
+                    <span class="lab-badge">Lab 3</span>
+                    <span>Lab 3</span>
+                </div>
+                <p class="pending-text">เร็ว ๆ นี้...</p>
+            </div>
+
+            <!-- Lab 4 -->
+            <div class="lab-card pending">  
+                <div class="lab-title">
+                    <span class="lab-badge">Lab 4</span>
+                    <span>Lab 4</span>
+                </div>
+                <p class="pending-text">เร็ว ๆ นี้...</p>
+            </div>
+
+            <!-- Lab 5 -->
+            <div class="lab-card pending">
+                <div class="lab-title">
+                    <span class="lab-badge">Lab 5</span>
+                    <span>Lab 5</span>
+                </div>
+                <p class="pending-text">เร็ว ๆ นี้...</p>
+            </div>
+
+            <!-- Lab 6 -->
+            <div class="lab-card pending">
+                <div class="lab-title">
+                    <span class="lab-badge">Lab 6</span>
+                    <span>Lab 6</span>
+                </div>
+                <p class="pending-text">เร็ว ๆ นี้...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Computer Game Development &copy; 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
